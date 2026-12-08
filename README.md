@@ -82,3 +82,7 @@ output/<topic-slug>/
   site/
     index.html                # full mode only
 ```
+
+## Credits
+
+Inspired by the [safe-agentic-workflow](https://github.com/bybren-llc/safe-agentic-workflow) pattern by Bybren LLC.
