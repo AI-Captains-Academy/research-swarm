@@ -20,7 +20,7 @@ Every generated page starts with this `<head>` structure, customized per the vis
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>[Topic] -- Research Swarm | AI Captains</title>
+  <title>[Topic] -- [header_text from plan.md]</title>
   <meta name="description" content="[Executive summary from briefing]">
 
   <!-- Google Fonts (max 2 families) -->

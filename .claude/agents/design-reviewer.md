@@ -47,7 +47,7 @@ OR
 ### Color Palette
 - [ ] Colors match the design brief's palette (check CSS custom properties or inline styles)
 - [ ] Sufficient contrast between text and background
-- [ ] Brand colors applied to header/footer (member branding or AI Captains defaults)
+- [ ] Brand colors applied to header/footer (member branding or the rig's defaults)
 
 ### Typography
 - [ ] Font families match the design brief
@@ -76,7 +76,7 @@ OR
 - [ ] Header contains correct branding (from plan or member-profile)
 - [ ] Footer contains correct branding
 - [ ] If member branding configured: matches member-profile.md values
-- [ ] If no member branding: shows AI Captains defaults
+- [ ] If no member branding: shows the rig's defaults
 
 ### Animations & Polish
 - [ ] CSS animations present as specified in brief

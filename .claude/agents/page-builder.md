@@ -51,7 +51,7 @@ Read the visual design brief and briefing. Understand:
 - The CSS animations and decorative elements specified
 - The table of contents design
 - The actual content from the briefing (all sections)
-- The branding specs (from plan.md -- member branding or AI Captains defaults)
+- The branding specs (from plan.md -- member branding or the rig's defaults)
 
 ### Step 2: Build the HTML
 
@@ -73,11 +73,11 @@ Construction order:
      - `@media (prefers-reduced-motion: no-preference)` wrapper for animations
      - `@media print` styles for print optimization
      - Table of contents styles (sticky positioning, scrollspy if specified)
-   - `<title>` from the topic name
+   - `<title>` from the topic name and the plan's `header_text`: `[Topic] -- [header_text]`
    - `<meta name="description">` from the executive summary
 
 2. **Header**: Branding as specified in the brief and plan.md
-   - Use the `header_text` from the plan (member branding or AI Captains default)
+   - Use the `header_text` from the plan (member branding or the rig's default)
    - Subtle, professional -- not a marketing banner
 
 3. **Hero/Title Section**: Topic title with the brief's hero treatment
@@ -100,7 +100,7 @@ Construction order:
 6. **Sources Section**: Clean, organized source list with working links
 
 7. **Footer**: Branding from plan.md
-   - Use the `footer_text` from the plan (member branding or AI Captains default)
+   - Use the `footer_text` from the plan (member branding or the rig's default)
    - Current year
    - Subtle, professional design per the brief
 
@@ -147,7 +147,7 @@ Before writing the final file, verify:
 - **No JavaScript beyond Tailwind config.** All animations are CSS-only.
 - **Responsive design.** Mobile-first with md: and lg: breakpoints.
 - **Print-optimized.** `@media print` styles for clean printing (hide ToC sidebar, adjust margins, remove backgrounds).
-- **Use branding from plan.md.** Header and footer use the `header_text` and `footer_text` values from the plan. These may be member-specific or AI Captains defaults.
+- **Use branding from plan.md.** Header and footer use the `header_text` and `footer_text` values from the plan. These may be member-specific or the rig's defaults.
 
 ## Tools Available
 

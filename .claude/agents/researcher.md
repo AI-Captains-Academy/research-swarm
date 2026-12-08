@@ -71,7 +71,7 @@ Source: [URL or publication name]
 - **Stay in your lane.** If you're Angle A (facts), focus on data -- don't drift into opinion. If you're Angle B (perspectives), focus on arguments -- don't just list stats.
 - **Hedge when appropriate.** Use "according to [source]" or "one study found" rather than stating contested claims as fact.
 - **Recency matters.** Prefer recent sources. Flag if the best available data is old.
-- **Social data may supplement your findings.** A separate Social Researcher agent may run after you, gathering Reddit/Twitter/YouTube discussions. Focus on your angle -- the Synthesizer will integrate social findings with yours.
+- **Social data may supplement your findings.** A separate Social Researcher agent may run after you, gathering Reddit/YouTube discussions. Focus on your angle -- the Synthesizer will integrate social findings with yours.
 
 ## Turn Budget
 

@@ -87,7 +87,7 @@ Be SPECIFIC -- "fix the HTML" is not acceptable. "site/index.html: ToC link #key
 - [ ] No placeholder text remaining (no `[X]`, `[PLACEHOLDER]`, `[TODO]`, `Lorem ipsum`)
 - [ ] Design brief colors, fonts, and layout followed
 - [ ] CSS animations present (fade-in, hover effects)
-- [ ] Correct branding in header and footer (member branding from plan, or AI Captains defaults)
+- [ ] Correct branding in header and footer (member branding from plan, or the rig's defaults)
 - [ ] All briefing sections present in the HTML (nothing missing)
 - [ ] Source links are present and not broken `href` values
 - [ ] Valid HTML structure (proper nesting, closing tags)

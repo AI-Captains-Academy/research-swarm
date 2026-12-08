@@ -29,7 +29,7 @@ Consolidated validation criteria for the Quality Reviewer agent.
 
 ### Social Data Validation (if social-intelligence.md exists -- IMPORTANT)
 
-- [ ] Social findings are attributed to specific platforms (Reddit, Twitter/X, YouTube)
+- [ ] Social findings are attributed to specific platforms (Reddit, YouTube)
 - [ ] Sentiment claims supported by actual discussion examples (quotes or paraphrases)
 - [ ] Social data supplements traditional research (not used as primary evidence for factual claims)
 - [ ] No fabricated Reddit posts, tweets, or YouTube references
@@ -71,8 +71,8 @@ Consolidated validation criteria for the Quality Reviewer agent.
 
 ### Branding (CRITICAL)
 
-- [ ] Header contains correct branding (check plan.md for header_text -- member branding or AI Captains default)
-- [ ] Footer contains correct branding (check plan.md for footer_text -- member branding or AI Captains default)
+- [ ] Header contains correct branding (check plan.md for header_text -- member branding or the rig's default)
+- [ ] Footer contains correct branding (check plan.md for footer_text -- member branding or the rig's default)
 - [ ] Brand colors used appropriately (#2563eb primary, #f59e0b accent -- or as adapted by brief)
 
 ### Content Specificity (IMPORTANT)

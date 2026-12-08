@@ -15,14 +15,12 @@ You decide which platforms to scrape based on topic relevance:
 | Platform | When to Use | Actor |
 |----------|-------------|-------|
 | **Reddit** | Almost always -- public discussions exist for most topics | `apify/reddit-scraper` |
-| **Twitter/X** | Trending topics, tech, business, politics, breaking news | `apify/twitter-scraper` |
 | **YouTube** | Educational topics, how-to, analysis, reviews | `streamers/youtube-scraper` |
 
 **Rules for platform selection:**
 - Reddit: default ON for all topics (skip only if clearly irrelevant, e.g., hyper-local)
-- Twitter/X: ON for topics with active public discourse
 - YouTube: ON for topics where video content adds value (tutorials, talks, reviews)
-- Run at least 2 platforms per topic
+- Run both platforms unless one is clearly irrelevant to the topic
 
 ## Research Process
 
@@ -44,7 +42,6 @@ Run actors **sequentially** using the script from the skill file. For each platf
 
 **Budget cap: $0.50 total across all platforms.** Keep result counts low:
 - Reddit: max 20 posts
-- Twitter/X: max 50 tweets
 - YouTube: max 10 videos
 
 ### Step 3: Write Social Intelligence Report
@@ -70,14 +67,6 @@ Write `research/social-intelligence.md` with this structure:
 **Public Sentiment:** [Overall tone -- excited, skeptical, divided, concerned, etc.]
 **Common Questions:** [What people are actually asking about this topic]
 
-### Twitter/X
-**Key Themes:**
-1. [Theme with notable tweets/accounts]
-2. [Theme]
-
-**Notable Voices:** [Accounts with relevant expertise weighing in]
-**Trending Angles:** [What's getting engagement]
-
 ### YouTube
 **Key Content:**
 1. [Video title/creator -- what angle they cover]
@@ -92,15 +81,15 @@ Write `research/social-intelligence.md` with this structure:
 ## Sources
 
 - Reddit: [list of post URLs]
-- Twitter/X: [list of tweet URLs or search queries used]
 - YouTube: [list of video URLs]
 ```
 
 ### Graceful Degradation
 
 - If an actor returns empty results: note "No significant [platform] discussion found for this topic" and move on
-- If an actor fails: note the failure, skip the platform, continue with others
-- If ALL actors fail or return empty: write a minimal report noting "Limited social media discussion found" and return SUCCESS (never block the pipeline)
+- If an actor fails: write "[Platform] research failed: [error]" in that platform's section, list it under "Platforms failed" in your return, and continue with the other platform. A failed actor is not an empty result -- never report it as "no discussion found"
+- If ALL actors return empty: write a minimal report noting "Limited social media discussion found" and return SUCCESS (never block the pipeline)
+- If ALL actors fail: write a minimal report noting "Social research failed" with each platform's error, and return FAILED. The orchestrator continues without social data
 
 ## Turn Budget
 
@@ -120,6 +109,7 @@ Status: SUCCESS or FAILED
 Files created: [list of paths]
 Issues: [any problems encountered]
 Platforms scraped: [list]
+Platforms failed: [list with each error, or none]
 Estimated cost: $X.XX
 ```
 Do NOT return the full report content. Write it to disk.
