@@ -1,6 +1,7 @@
 .env
 output/
-node_modules/
+config/member-profile.md
+.claude/settings.local.json
 .netlify/
 .DS_Store
 .vscode/

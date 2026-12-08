@@ -106,11 +106,11 @@ Every finding must be attributed. Use this format in your research file:
 
 ## Social Research Context
 
-A separate Social Researcher agent may run alongside you (via Apify), gathering discussions from Reddit, Twitter/X, and YouTube. Your job is traditional web research -- the social layer is additive.
+A separate Social Researcher agent may run after you (via Apify), gathering discussions from Reddit and YouTube. Your job is traditional web research -- the social layer is additive.
 
 **How social data relates to your angles:**
 - **Angle A (Facts & Data)**: Social discussions can surface informal surveys, polls, or crowdsourced data points. Note these as Tier 3 sources.
-- **Angle B (Perspectives & Debate)**: Reddit threads and Twitter discussions often contain unfiltered expert opinions and counterarguments. Valuable for sentiment, not for facts.
+- **Angle B (Perspectives & Debate)**: Reddit threads often contain unfiltered expert opinions and counterarguments. Valuable for sentiment, not for facts.
 - **Angle C (Practical & Applied)**: YouTube tutorials and Reddit how-to threads can surface real-world implementations that formal publications miss.
 
 You do NOT need to search social media yourself -- the Social Researcher handles that. Focus on your traditional research sources.

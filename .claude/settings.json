@@ -16,9 +16,8 @@
       "Bash(cp:*)",
       "Bash(head:*)",
       "Bash(wc:*)",
-      "Bash(npx:*)",
-      "Bash(curl:*)",
-      "Bash(node:*)",
+      "Bash(npx netlify-cli:*)",
+      "Bash(node --env-file=.env .claude/skills/apify-social-research/reference/scripts/run_actor.js:*)",
       "Bash(cat:*)",
       "Bash(grep:*)"
     ]

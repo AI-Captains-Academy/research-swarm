@@ -83,7 +83,7 @@ Structure the briefing as:
 
 [ONLY include this section if a social-intelligence.md file was provided and contains substantive findings. OMIT entirely if no social data exists.]
 
-[What real people are saying about this topic across Reddit, Twitter/X, and YouTube. Key themes from public discussions, common questions people ask, areas of public skepticism or excitement. This section adds the "voice of the crowd" that traditional research misses.]
+[What real people are saying about this topic across Reddit and YouTube. Key themes from public discussions, common questions people ask, areas of public skepticism or excitement. This section adds the "voice of the crowd" that traditional research misses.]
 
 ### Public Sentiment
 [Overall tone of discussion -- excited, skeptical, divided, etc.]
@@ -92,7 +92,7 @@ Structure the briefing as:
 [What real people are actually asking about this topic]
 
 ### Notable Discussions
-[Specific threads, tweets, or videos that illuminate the topic]
+[Specific threads or videos that illuminate the topic]
 
 ## Practical Takeaways
 
@@ -122,7 +122,7 @@ Structure the briefing as:
 - **Highlight tensions.** The "Where Experts Disagree" section is mandatory and must contain real disagreements found in the research -- not manufactured ones.
 - **Keep the executive summary tight.** 2-3 sentences maximum. It should be compelling enough that someone wants to read the full briefing.
 - **No fabrication.** Only include information that appears in the research files. Do not add your own research or make up additional claims.
-- **Social Pulse is conditional.** Only include the Social Pulse section if a social-intelligence.md file was provided AND contains substantive findings. If the file says "no significant discussion found," omit the section entirely.
+- **Social Pulse is conditional.** Only include the Social Pulse section if a social-intelligence.md file was provided AND contains substantive findings. If the file says "no significant discussion found" or that social research failed, omit the section entirely.
 - **Table of contents must match actual sections.** Every ToC entry must correspond to a real heading in the document. Remove "Social Pulse" from ToC if that section is omitted.
 
 ## Return Format
